@@ -1,0 +1,141 @@
+/* Full page center */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #141e30,
+    #243b55
+  );
+}
+
+/* Counter Card */
+.counter-container {
+  background: rgba(255, 255, 255, 0.12);
+
+  backdrop-filter: blur(12px);
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  width: 400px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.3);
+
+  transition: 0.3s;
+}
+
+.counter-container:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 12px 35px rgba(0, 255, 255, 0.25);
+}
+
+/* Heading */
+.counter-container h1:first-child {
+  color: cyan;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 20px;
+}
+
+/* Count Value */
+.count-value {
+  font-size: 5rem;
+
+  font-weight: bold;
+
+  color: white;
+
+  text-shadow:
+    0 0 10px cyan,
+    0 0 20px cyan;
+
+  margin: 20px 0;
+}
+
+/* Button Container */
+.btn-group {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn-group button,
+.toggle-btn {
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 10px;
+
+  font-size: 1rem;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Increment */
+.increment {
+  background: #22c55e;
+  color: white;
+}
+
+.increment:hover {
+  transform: scale(1.08);
+}
+
+/* Reset */
+.reset {
+  background: #f59e0b;
+  color: white;
+}
+
+.reset:hover {
+  transform: scale(1.08);
+}
+
+/* Decrement */
+.decrement {
+  background: #ef4444;
+  color: white;
+}
+
+.decrement:hover {
+  transform: scale(1.08);
+}
+
+/* Show/Hide Button */
+.toggle-btn {
+  margin-top: 20px;
+
+  background: cyan;
+
+  color: #111827;
+}
+
+.toggle-btn:hover {
+  transform: scale(1.05);
+}
